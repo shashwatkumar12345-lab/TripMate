@@ -1,0 +1,7 @@
+{
+  "name": "Remix Remix: TripMate",
+  "description": "A premium marketplace connecting young travelers with verified travel agencies for personalized and group trip planning.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
